@@ -5,3 +5,6 @@ __pycache__/
 biblioteca.db
 app/static/portadas/*
 !app/static/portadas/.gitkeep
+
+.venv/
+__pycache__/
