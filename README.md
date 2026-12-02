@@ -2,7 +2,7 @@
 
 API REST para gestionar una biblioteca: autores, libros y reseñas. Desarrollada con **FastAPI** y **SQLModel**, con base de datos **SQLite**, caché en **Redis**, subida de portadas y pruebas automatizadas con **pytest**.
 
-**Autor:** [Tu nombre]
+**Autor:** Luis Andres Tuñas Esparza
 
 ## 🎯 Descripción del dominio
 
@@ -230,4 +230,5 @@ Además de la API, el proyecto incluye una interfaz web en `http://127.0.0.1:800
 
 ### Catálogo web: ranking servido desde la caché de Redis
 ![Catálogo web: ranking servido desde la caché de Redis](docs/capturas/14-catalogo-cache-redis.png)
+
 
