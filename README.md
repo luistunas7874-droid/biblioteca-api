@@ -232,3 +232,10 @@ Además de la API, el proyecto incluye una interfaz web en `http://127.0.0.1:800
 ![Catálogo web: ranking servido desde la caché de Redis](docs/capturas/14-catalogo-cache-redis.png)
 
 
+
+## Probar en línea
+
+- API: https://biblioteca-api-pj1q.onrender.com
+- Documentación interactiva (Swagger): https://biblioteca-api-pj1q.onrender.com/docs
+
+> Está en el plan gratuito de Render: si no recibe visitas, se duerme y la primera petición puede tardar entre 30 y 60 segundos en responder.
