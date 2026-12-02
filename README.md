@@ -239,3 +239,11 @@ Además de la API, el proyecto incluye una interfaz web en `http://127.0.0.1:800
 - Documentación interactiva (Swagger): https://biblioteca-api-pj1q.onrender.com/docs
 
 > Está en el plan gratuito de Render: si no recibe visitas, se duerme y la primera petición puede tardar entre 30 y 60 segundos en responder.
+
+## Probar en línea
+
+- API: https://biblioteca-api-pj1q.onrender.com
+- Documentación interactiva (Swagger): https://biblioteca-api-pj1q.onrender.com/docs
+- Catálogo web: https://biblioteca-api-pj1q.onrender.com/static/catalogo.html
+
+> Está desplegada en el plan gratuito de Render: si no recibe visitas, el servicio se duerme y la primera petición puede tardar entre 30 y 60 segundos. Además, el disco es efímero, así que los datos creados en línea se pierden al reiniciarse.
